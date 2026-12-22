@@ -16,9 +16,6 @@ jobs:
         with:
           node-version-file: .nvmrc
 
-      - name: Install Doppler CLI
-        uses: dopplerhq/cli-action@v4
-
       - name: Install packages
         run: make install
 
@@ -31,6 +28,5 @@ jobs:
       - name: Build
         run: make build
         env:
-          DOPPLER_TOKEN: ${{ secrets.DOPPLER_TOKEN }}
           SITE_VERSION_NAME: ${{ steps.vars.outputs.version_name }}
           SITE_VERSION_LINK: ${{ steps.vars.outputs.version_link }}

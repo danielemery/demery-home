@@ -6,19 +6,6 @@ Should provide key links and contact details for Daniel Emery.
 
 ## Build
 
-### Doppler
-
-Doppler is using for application configuration and is required for all development environments.
-
-You can connect to your project using:
-
-```sh
-doppler login
-doppler setup
-```
-
-The Makefile will automatically invoke commands with `doppler run` where necessary.
-
 ### Makefile
 
 A `Makefile` is provided defining each possible action.

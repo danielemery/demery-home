@@ -44,7 +44,7 @@
       <!-- <item name="CV" :link="constants.cvLink"><id-card-alt-solid /></item> -->
     </item-container>
     <link-container>
-      <footer-link :link="`mailto:${environment.email}`"><envelope-solid /></footer-link>
+      <footer-link :link="`mailto:${constants.email}`"><envelope-solid /></footer-link>
       <!-- <footer-link :link="`address`"><bitcoin /></footer-link> -->
       <footer-link :link="constants.linkedInLink"><linkedin /></footer-link>
     </link-container>
