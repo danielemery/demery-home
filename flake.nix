@@ -37,7 +37,6 @@
         in {
           default = pkgs.mkShell {
             buildInputs = with pkgs; [
-              doppler
               nodejs
               sync-node-version
             ];
